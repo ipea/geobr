@@ -1,3 +1,14 @@
+# geobr (development version)
+
+**Minor changes**
+
+- `read_metro_area()` now alerts users (when `verbose = TRUE`) whenever the
+  returned dataset contains municipalities appearing more than once (either
+  across multiple `subdivision` entries within the same metropolitan area, such
+  as São Paulo, or across overlapping metropolitan areas), and documents how to
+  deduplicate before joining or aggregating municipal-level data. Addresses
+  [#456](https://github.com/ipea/geobr/issues/456).
+
 # geobr v2.1.0
 
 **New features**
