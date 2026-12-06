@@ -1,6 +1,18 @@
 # log history of geobr package development in Python
 
 -------------------------------------------------------
+# 2.1.2 (unreleased)
+
+**Minor changes**
+
+- `read_metro_area()` now emits a `UserWarning` whenever the returned dataset
+  contains municipalities appearing more than once (either across multiple
+  `subdivision` entries within the same metropolitan area, such as São Paulo,
+  or across overlapping metropolitan areas), and documents how to deduplicate
+  before joining or aggregating municipal-level data. Addresses
+  [#456](https://github.com/ipea/geobr/issues/456).
+
+-------------------------------------------------------
 # 2.1.1
 
 **Bug fixes**
